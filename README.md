@@ -7,7 +7,7 @@
 
 ![I love Wayward Vagabond](https://github.com/Enigma413/Enigma413/blob/main/IMG_0189.gif)
 
-# hiiiiiiiii!!! my interest are Homestuck / Postal Dude / Venture Bros and more!! but I am most likely gonna add my interest in my wip strawpage soon! 
+# hihihihihihiiiiiiiii!!! my interest are Homestuck / Postal Dude / Venture Bros and more!! but I am most likely gonna add my interest in my wip strawpage soon! 
 
 ![Bee whimsical](https://github.com/Enigma413/Enigma413/blob/main/IMG_0195.png)
 ![I love Frutiger aesthetic](https://github.com/Enigma413/Enigma413/blob/main/IMG_0196.png)
